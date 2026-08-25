@@ -1,0 +1,12 @@
+DistanceInKilometers=float(input("Enter a distance in kilometers: "))
+ConversionFactor= 0.621371
+FormulaToConvertIntoMiles= DistanceInKilometers*ConversionFactor
+print("Distance in miles:", FormulaToConvertIntoMiles)
+
+AnotherDistanceInKilometers= input("Do you want to convert another distance? (yes/no): ")
+if AnotherDistanceInKilometers=="yes":
+    OtherDistance= float(input("Enter a distance in kilometers: "))
+    MilesOfOthertDistance=  OtherDistance*ConversionFactor
+    print("Distance in miles:", MilesOfOthertDistance)
+else:
+    print("Program ended")
