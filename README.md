@@ -24,3 +24,7 @@ Distance in miles: 4.97097
 Do you want to convert another ditance?  yes
 Enter ditance in kilometers: 93
 Distance in miles: 57.7875
+
+##Author
+Name: Zak Aiden M. Ross
+Section: 8-Rosal
