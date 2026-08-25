@@ -16,7 +16,7 @@ This program converts 1 to 2 examples kilometers(km) into miles by multiplying t
 1. x (Distance in kilometers)
 2. y (0.621371)
 3. a (yes)
-4. q (Another number of distance in kilometers)
+4. q (Another distance in kilometers)
 
 ##Sample output
 Enter a distance in kilometers: 8
